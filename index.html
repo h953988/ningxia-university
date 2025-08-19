@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>身体的诗与远方 - 当代中国体重变迁录</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- 进度导航栏 -->
+    <nav class="progress-nav" id="progressNav">
+        <div class="nav-item" data-target="hero">
+            <div class="nav-dot"></div>
+            <div class="nav-label">开篇</div>
+        </div>
+        <div class="nav-item" data-target="chapter1">
+            <div class="nav-dot"></div>
+            <div class="nav-label">肥胖之殇</div>
+        </div>
+        <div class="nav-item" data-target="chapter2">
+            <div class="nav-dot"></div>
+            <div class="nav-label">食之变迁</div>
+        </div>
+        <div class="nav-item" data-target="chapter3">
+            <div class="nav-dot"></div>
+            <div class="nav-label">动之衰微</div>
+        </div>
+        <div class="nav-item" data-target="chapter4">
+            <div class="nav-dot"></div>
+            <div class="nav-label">美之流转</div>
+        </div>
+        <div class="nav-item" data-target="ending">
+            <div class="nav-dot"></div>
+            <div class="nav-label">归于本真</div>
+        </div>
+    </nav>
+
+    <!-- 开篇页面 -->
+    <section class="hero-section" id="hero">
+        <div class="ink-bg"></div>
+        <div class="hero-content">
+            <h1 class="main-title">身体的诗与远方</h1>
+            <h2 class="sub-title">当代中国体重变迁录</h2>
+            <p class="hero-poem">身如浮萍随波逐流，心似明镜照见真我</p>
+            <div class="scroll-indicator">
+                <div class="scroll-text">向下滚动探索</div>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第一章：肥胖之殇 -->
+    <section class="chapter-section" id="chapter1">
+        <div class="chapter-header">
+            <h2 class="chapter-title">肥胖之殇</h2>
+            <h3 class="chapter-subtitle">数字背后的健康危机</h3>
+            <p class="chapter-poem">病从口入祸从天降，数字无情诉衷肠</p>
+        </div>
+
+        <div class="content-container">
+            <div class="text-with-image">
+                <div class="chapter-text-detailed">
+                    <h4>肥胖流行的严峻现实</h4>
+                    <p>根据《中国居民营养与慢性病状况报告（2020年）》，我国18岁及以上居民超重率、肥胖率分别为34.3%和16.4%。这意味着每三个成年人中就有一个超重，每六个人中就有一个肥胖。</p>
+                    <p>更令人担忧的是，不同年龄段的肥胖率呈现出复杂的分布：18-44岁青壮年肥胖率为16.4%，45-59岁中年人群达到18.3%，而60岁及以上老年人为13.6%。中年人群成为肥胖的高发人群。</p>
+                </div>
+                <img src="img/obesity-vs-normal-weight-comparison-silhouettes-chinese-ink-400x300_1751126539821_1.png"
+                     alt="肥胖与正常体重对比图"
+                     class="obesity-comparison">
+            </div>
+
+            <div class="china-map-info">
+                <h4>地域分布特征</h4>
+                <p>根据数据显示，我国肥胖率呈现明显的地域差异：</p>
+                <ul>
+                    <li><strong>华北地区：</strong>肥胖率相对较高，与高盐饮食习惯相关</li>
+                    <li><strong>华南地区：</strong>肥胖率相对较低，但呈上升趋势</li>
+                    <li><strong>西部地区：</strong>城乡差异显著，城市肥胖率快速增长</li>
+                    <li><strong>东部沿海：</strong>城市化程度较高地区肥胖率相对突出</li>
+                </ul>
+            </div>
+
+            <div class="data-visualization">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="34.3">0</div>
+                    <div class="stat-label">超重率 (%)</div>
+                    <div class="ink-circle"></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="16.4">0</div>
+                    <div class="stat-label">肥胖率 (%)</div>
+                    <div class="ink-circle"></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="54.95">0</div>
+                    <div class="stat-label">死亡人数 (万)</div>
+                    <div class="ink-circle"></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="4180">0</div>
+                    <div class="stat-label">预测医疗费用 (亿元)</div>
+                    <div class="ink-circle"></div>
+                </div>
+            </div>
+
+            <div class="health-risks-section">
+                <h4>肥胖带来的健康风险</h4>
+                <div class="risk-grid">
+                    <div class="risk-item">
+                        <img src="img/diabetes-medical-icon-insulin-syringe-chinese-ink-100x100_1751128555897_1.png"
+                             alt="糖尿病图标"
+                             class="diabetes-icon">
+                        <h5>2型糖尿病</h5>
+                        <p>肥胖者患糖尿病风险增加2-3倍</p>
+                    </div>
+                    <div class="risk-item">
+                        <img src="img/heart-disease-medical-icon-cardiovascular-chinese-ink-100x100_1751128600243_1.png"
+                             alt="心脏病图标"
+                             class="heart-icon">
+                        <h5>心血管疾病</h5>
+                        <p>2019年11.98%心血管死亡归因于高BMI</p>
+                    </div>
+                    <div class="risk-item">
+                        <img src="img/cancer-medical-icon-cell-division-oncology-chinese-ink-100x100_1751128664345_1.png"
+                             alt="癌症图标"
+                             class="cancer-icon">
+                        <h5>多种肿瘤</h5>
+                        <p>肥胖与多种癌症发生密切相关</p>
+                    </div>
+                    <div class="risk-item">
+                        <img src="img/arthritis-joint-medical-icon-orthopedic-chinese-ink-100x100_1751128713554_1.png"
+                             alt="关节炎图标"
+                             class="joint-icon">
+                        <h5>骨关节疾病</h5>
+                        <p>体重增加关节负担，加速软骨磨损</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chapter-text">
+                <p>近四十年间，国人体态悄然生变。昔日温饱不继，今朝营养过剩。数据如镜，映照时代变迁之影。肥胖不仅是个人健康问题，更是社会发展的隐忧。预测到2030年，我国成年人超重肥胖率可达65.3%，医疗费用负担将达4180亿元，约占全国医疗费用总额的21.5%。</p>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="obesityTrendChart"></canvas>
+            </div>
+
+            <div class="economic-burden">
+                <h4>经济负担的沉重代价</h4>
+                <div class="burden-stats">
+                    <div class="burden-item">
+                        <img src="img/money-economic-icon-chinese-copper-coins-financial-burden-80x80_1751128790485_1.png"
+                             alt="金钱图标"
+                             class="money-icon">
+                        <div class="burden-text">
+                            <h5>医疗费用激增</h5>
+                            <p>肥胖相关疾病治疗费用逐年攀升，给家庭和社会带来沉重负担</p>
+                        </div>
+                    </div>
+                    <div class="burden-item">
+                        <img src="img/productivity-work-icon-labor-efficiency-chinese-ink-80x80_1751128841136_1.png"
+                             alt="生产力图标"
+                             class="productivity-icon">
+                        <div class="burden-text">
+                            <h5>劳动生产力下降</h5>
+                            <p>肥胖导致的疾病增加缺勤率，降低工作效率</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第二章：食之变迁 -->
+    <section class="chapter-section" id="chapter2">
+        <div class="chapter-header">
+            <h2 class="chapter-title">食之变迁</h2>
+            <h3 class="chapter-subtitle">四十年饮食风云录</h3>
+            <p class="chapter-poem">民以食为天，食以安为先。古今饮食变，健康在其间。</p>
+        </div>
+
+        <div class="content-container">
+            <div class="diet-intro">
+                <h4>饮食结构的深刻变革</h4>
+                <p>从1982年到2020年，中国人的餐桌发生了翻天覆地的变化。这不仅是食物种类的丰富化，更是饮食结构的根本性转变。传统的以谷物为主的饮食模式逐渐被高蛋白、高脂肪的现代饮食所取代。</p>
+            </div>
+
+            <img src="img/ancient-vs-modern-dining-table-comparison-chinese-ink-1000x400_1751126888104_1.png"
+                 alt="古代餐桌vs现代餐桌对比图"
+                 class="ancient-table">
+
+            <div class="food-categories">
+                <div class="food-category">
+                    <h4>主食变迁：从粗粮到精粮</h4>
+                    <div class="food-detail">
+                        <img src="img/coarse-grains-vs-refined-grains-comparison-chinese-ink-300x200_1751126929147_1.png"
+                             alt="粗粮vs精粮对比图"
+                             class="grain-comparison">
+                        <div class="food-text">
+                            <p><strong>1982年：</strong>谷物摄入量509.7克/天，占能量来源的70%以上，以粗粮杂粮为主。</p>
+                            <p><strong>2020年：</strong>谷物摄入量降至296.3克/天，仅占能量来源的50%以下，精制米面占主导。</p>
+                            <p><strong>问题：</strong>全谷物和杂粮摄入严重不足，推荐量50-150克/天，实际仅约30克。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-category">
+                    <h4>动物性食品：从稀缺到过量</h4>
+                    <div class="food-detail">
+                        <div class="food-text">
+                            <p><strong>肉类消费激增：</strong>从1982年的20.2克/天显著增长至2020年的126.2克/天，增长超过5倍。其中猪肉占比最高约60%，禽类、牛羊肉次之。</p>
+                            <p><strong>蛋类稳步增长：</strong>从7.3克/天增至48.3克/天，已接近推荐量上限。</p>
+                            <p><strong>奶类仍显不足：</strong>虽从8.1克/天增至35.8克/天，但仍远低于推荐的300克/天。</p>
+                        </div>
+                        <img src="img/meat-consumption-evolution-chinese-ink-painting-300x200_1751126967358_1.png"
+                             alt="肉类消费变化图"
+                             class="meat-evolution">
+                    </div>
+                </div>
+
+                <div class="food-category">
+                    <h4>油脂摄入：超标的隐忧</h4>
+                    <div class="food-detail">
+                        <img src="img/cooking-oil-consumption-increase-chinese-ink-painting-300x200_1751127010319_1.png"
+                             alt="食用油消费图"
+                             class="oil-consumption">
+                        <div class="food-text">
+                            <p><strong>食用油激增：</strong>从18.2克/天增至43.2克/天，远超推荐量25-30克。农村地区增速更快，2012-2020年增长15%。</p>
+                            <p><strong>脂肪供能比过高：</strong>从1982年的18.4%飙升至2020年的34.6%，超过WHO推荐的30%上限。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="taiji-comparison">
+                <div class="taiji-container">
+                    <div class="taiji-circle">
+                        <div class="taiji-half taiji-1982">
+                            <span>1982年</span>
+                            <div class="food-data">谷物: 509.7g</div>
+                        </div>
+                        <div class="taiji-half taiji-2020">
+                            <span>2020年</span>
+                            <div class="food-data">谷物: 296.3g</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-container">
+                <div class="bamboo-scroll">
+                    <div class="scroll-content">
+                        <div class="food-change-item">
+                            <span class="food-name">肉类</span>
+                            <span class="food-old">20.2g</span>
+                            <span class="arrow">→</span>
+                            <span class="food-new">126.2g</span>
+                        </div>
+                        <div class="food-change-item">
+                            <span class="food-name">蛋类</span>
+                            <span class="food-old">7.3g</span>
+                            <span class="arrow">→</span>
+                            <span class="food-new">48.3g</span>
+                        </div>
+                        <div class="food-change-item">
+                            <span class="food-name">奶类</span>
+                            <span class="food-old">8.1g</span>
+                            <span class="arrow">→</span>
+                            <span class="food-new">35.8g</span>
+                        </div>
+                        <div class="food-change-item">
+                            <span class="food-name">食用油</span>
+                            <span class="food-old">18.2g</span>
+                            <span class="arrow">→</span>
+                            <span class="food-new">43.2g</span>
+                        </div>
+                        <div class="food-change-item">
+                            <span class="food-name">蔬菜</span>
+                            <span class="food-old">推荐500g</span>
+                            <span class="arrow">→</span>
+                            <span class="food-new">实际270g</span>
+                        </div>
+                        <div class="food-change-item">
+                            <span class="food-name">水果</span>
+                            <span class="food-old">推荐350g</span>
+                            <span class="arrow">→</span>
+                            <span class="food-new">实际55g</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="processed-food-section">
+                <h4>加工食品与外卖的兴起</h4>
+                <div class="processed-grid">
+                    <div class="processed-item">
+                        <img src="img/sugary-drinks-bottles-chinese-ink-painting-150x150_1751127053774_1.png"
+                             alt="含糖饮料图"
+                             class="sugary-drinks">
+                        <h5>含糖饮料</h5>
+                        <p>2019年人均消费约35升/年，是2002年的3倍</p>
+                    </div>
+                    <div class="processed-item">
+                        <img src="img/snacks-junk-food-chips-candies-chinese-ink-150x150_1751127096895_1.png"
+                             alt="零食图"
+                             class="snacks">
+                        <h5>高糖高脂零食</h5>
+                        <p>儿童青少年每日零食供能比达10%以上</p>
+                    </div>
+                    <div class="processed-item">
+                        <img src="img/takeout-food-delivery-smartphone-ordering-chinese-ink-150x150_1751127136596_1.png"
+                             alt="外卖图"
+                             class="takeout">
+                        <h5>外卖依赖</h5>
+                        <p>2023年用户超5亿，单餐盐油含量超过家庭烹饪的1.5倍</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chapter-text">
+                <p>昔日粗茶淡饭，今朝珍馐满桌。谷物为王让位，肉蛋奶类称雄。油盐糖脂激增，蔬果摄入不足。饮食结构之变，映射时代变迁。从温饱到小康，从匮乏到过剩，中国人的餐桌见证了经济发展的奇迹，也承载着健康转型的挑战。</p>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="dietComparisonChart"></canvas>
+            </div>
+
+            <div class="regional-differences">
+                <h4>地域与城乡差异</h4>
+                <div class="difference-grid">
+                    <div class="difference-item">
+                        <img src="img/north-vs-south-china-diet-regional-differences-chinese-ink-400x250_1751128955062_1.png"
+                             alt="南北饮食差异图"
+                             >
+                        <h5>南北差异</h5>
+                        <p>北方以面食、高盐为主；南方米饭为主，但油脂和甜食消费更高</p>
+                        <img src="img/rural-vs-urban-diet-lifestyle-comparison-chinese-ink-400x250_1751128896192_1.png"
+                             alt="城乡差异对比图"
+                             >
+                        <h5>城乡差异</h5>
+                        <p>农村肉类消费增长幅度是城市的2倍，但水果奶类仍低于城市水平</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第三章：动之衰微 -->
+    <section class="chapter-section" id="chapter3">
+        <div class="chapter-header">
+            <h2 class="chapter-title">动之衰微</h2>
+            <h3 class="chapter-subtitle">从田间劳作到屏幕前的生活变迁</h3>
+            <p class="chapter-poem">昔日躬耕陇亩间，今朝久坐屏幕前。科技便民亦伤身，动静失衡需深思。</p>
+        </div>
+        
+        <div class="content-container">
+            <img src="img/farm-to-office-lifestyle-transformation-chinese-ink-1200x500_1751127172502_1.png"
+                 alt="农田到办公室场景转换图"
+                 class="farm-to-office">
+            
+            <div class="activity-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1980年</div>
+                    <div class="timeline-content">
+                        <img src="img/farmer-working-silhouette-icon-chinese-ink-100x100_1751127241600_1.png"
+                             alt="农夫图标"
+                             class="farmer-icon">
+                        <span>农业就业: 68%</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2022年</div>
+                    <div class="timeline-content">
+                        <img src="img/office-worker-computer-silhouette-icon-chinese-ink-100x100_1751127277850_1.png"
+                             alt="办公室图标"
+                             class="office-icon">
+                        <span>农业就业: 24%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hourglass-container">
+                <div class="hourglass">
+                    <div class="hourglass-top"></div>
+                    <div class="hourglass-bottom"></div>
+                    <div class="sand"></div>
+                </div>
+                <div class="sitting-time">
+                    <span>久坐时间</span>
+                    <span class="time-change">4.1h → 6.4h</span>
+                </div>
+            </div>
+            
+            <div class="chapter-text">
+                <p>机器代人力，车轮替双足。久坐成常态，屏幕伴终日。科技虽便民，健康需自律。</p>
+            </div>
+            
+            <div class="chart-container">
+                <canvas id="activityChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第四章：美之流转 -->
+    <section class="chapter-section" id="chapter4">
+        <div class="chapter-header">
+            <h2 class="chapter-title">美之流转</h2>
+            <h3 class="chapter-subtitle">审美标准的时代印记</h3>
+            <p class="chapter-poem">环肥燕瘦各有时，审美标准随风移。健康为本方是道，莫让外表迷心智。</p>
+        </div>
+        
+        <div class="content-container">
+            <img src="img/female-body-silhouette-evolution-beauty-standards-chinese-ink-1000x300_1751127317316_1.png"
+                 alt="不同时代女性身材剪影演变图"
+                 class="beauty-evolution">
+            
+            <div class="beauty-timeline">
+                <div class="timeline-scroll">
+                    <div class="beauty-era">
+                        <img src="img/1980s-beauty-standard-plump-blessed-prosperity-chinese-ink-150x150_1751130399350_1.png"
+                             alt="1980年代丰满即福气"
+                             class="era-image">
+                        <div class="era-year">1980年代</div>
+                        <div class="era-standard">"丰满即福气"</div>
+                        <div class="era-bmi">BMI 23-25</div>
+                        <div class="era-description">富态为美，体现福气与健康</div>
+                    </div>
+                    <div class="beauty-era">
+                        <img src="img/1990s-2010s-beauty-standard-slim-thin-modern-chinese-ink-150x150_1751130482734_1.png"
+                             alt="1990-2010年瘦即是美"
+                             class="era-image">
+                        <div class="era-year">1990-2010年</div>
+                        <div class="era-standard">"瘦即是美"</div>
+                        <div class="era-bmi">BMI 18-20</div>
+                        <div class="era-description">纤瘦为美，追求骨感美学</div>
+                    </div>
+                    <div class="beauty-era">
+                        <img src="img/2020s-beauty-standard-healthy-balanced-wellness-chinese-ink-150x150_1751130562298_1.png"
+                             alt="2020年后健康为美"
+                             class="era-image">
+                        <div class="era-year">2020年后</div>
+                        <div class="era-standard">"健康为美"</div>
+                        <div class="era-bmi">BMI 20-22</div>
+                        <div class="era-description">健康为美，注重身心平衡</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gender-comparison">
+                <div class="gender-fish">
+                    <div class="fish-female">
+                        <span>女性</span>
+                        <div class="stat">55%曾因体重焦虑节食</div>
+                    </div>
+                    <div class="fish-male">
+                        <span>男性</span>
+                        <div class="stat">健身房会员占比 30%→50%</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="balance-scale">
+                <img src="img/pngsucai_7071971_d6c1e6.png"
+                     alt="天平秤图标"
+                     class="scale-icon">
+                <div class="balance-text">健康与审美的平衡</div>
+            </div>
+            
+            <div class="chapter-text">
+                <p>审美如流水，随时代而变。昔崇丰腴美，今尚骨感瘦。网络推波澜，标准更多元。健康与美丽，当寻平衡点。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 尾声：归于本真 -->
+    <section class="ending-section" id="ending">
+        <div class="ending-content">
+            <img src="img/traditional-balance-scale-health-beauty-symbol-chinese-ink-200x150_1751127401387_1.png"
+                 alt="太极图案平衡象征"
+                 class="taiji-balance">
+            
+            <h2 class="ending-title">归于本真</h2>
+            <h3 class="ending-subtitle">寻找健康与美的平衡</h3>
+            <p class="ending-poem">身心和谐方为美，健康长寿是真福。莫为外表困心智，内外兼修才是道。</p>
+            
+            <div class="ending-text">
+                <p>四十年变迁路，得失需深思。科技带便利，健康不可失。饮食求均衡，运动要坚持。审美多包容，健康最珍贵。</p>
+            </div>
+        </div>
+    </section>
+
+<!-- 新添加的参考文献和团队信息部分 -->
+    <section class="reference-section">
+        <div class="reference-container">
+            <h3 class="reference-title">数据来源</h3>
+            <div class="reference-items">
+                <div class="reference-item">【1】《中国居民营养与慢性病状况报告（2020年）》，国家卫生健康委员会，2020年；</div>
+                <div class="reference-item">【2】《World Obesity Atlas 2025》，世界肥胖联盟，2025年；</div>
+                <div class="reference-item">【3】《糖尿病、肥胖与代谢》期刊，2023年；</div>
+                <div class="reference-item">【4】《健康中国行动（2019–2030年）》，国务院健康中国行动推进委员会，2019年；</div>
+		<div class="reference-item">【5】《成人肥胖食养指南（2024年版）》，国家卫生健康委员会等16部门，2024年；</div>
+            </div>
+            
+            <div class="image-note">
+                注:文中部分图片来源于央广网、凤凰网、澎湃新闻、界面新闻等网络或平台，如有侵权，请联系删除。
+            </div>
+            
+            <div class="team-info">
+                团队成员：贺炳钰、海建龙、康福莉、丁雪
+            </div>
+            <div class="team-info">
+                指导老师：高燕
+            </div>
+            <div class="team-info">
+                宁夏大学新闻传播学院
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
